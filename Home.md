@@ -67,3 +67,4 @@
     一个用户界面就如一个笑话那样，如果你需要解释，那么证明它并不够好；
 
     Tests are great for performance: Write slow (but correct) implementation then verify optimizations don’t break anything with tests.
+原文地址 http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2016/0218/3978.html
